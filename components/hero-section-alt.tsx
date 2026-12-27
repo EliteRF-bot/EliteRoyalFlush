@@ -31,11 +31,11 @@ export function HeroSectionAlt() {
               Make a Deposit
             </a>
             <a
-              href="tel:4422580222"
+              href="tel:+14422580122"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-8 py-4 text-base font-semibold text-foreground transition-colors hover:bg-muted"
             >
               <Phone className="size-4" aria-hidden="true" />
-              442-258-0222
+              442-258-0122
             </a>
           </div>
 

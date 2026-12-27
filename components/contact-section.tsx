@@ -4,8 +4,8 @@ const CONTACT_ITEMS = [
   {
     icon: Phone,
     label: 'Phone',
-    value: '442-258-0222',
-    href: 'tel:+14422580222',
+    value: '442-258-0122',
+    href: 'tel:+14422580122',
   },
   {
     icon: Mail,
