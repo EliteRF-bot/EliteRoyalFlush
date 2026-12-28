@@ -11,7 +11,7 @@ export function HeroSection() {
           backgroundImage: "url('/images/2-stall-trailer-intro.jpg')",
           backgroundPosition: 'center top',
           backgroundRepeat: 'no-repeat',
-          backgroundSize: 'max(100%, 150svh) auto',
+          backgroundSize: 'auto 220%',
         }}
       />
       <div
