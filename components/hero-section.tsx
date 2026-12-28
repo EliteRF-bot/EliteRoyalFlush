@@ -10,11 +10,11 @@ export function HeroSection() {
         fill
         priority
         sizes="100vw"
-        className="origin-top scale-[2.2] object-cover object-top brightness-110 sm:scale-[1.8] lg:scale-125"
+        className="z-0 object-cover object-[center_15%]"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/50"
+        className="absolute inset-0 z-[1] bg-black/25"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-28 pb-16 sm:px-8 md:px-8 md:pt-32">
