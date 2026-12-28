@@ -4,14 +4,17 @@ import { Star } from 'lucide-react'
 export function HeroSection() {
   return (
     <section id="top" className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-black">
-      <Image
-        src="/images/2-stall-trailer-intro.jpg"
-        alt="Elite Royal Flush black luxury restroom trailer at an evening event"
-        fill
-        priority
-        sizes="100vw"
-        className="z-0 origin-top scale-[2.2] object-cover object-top sm:scale-[1.8] lg:scale-125"
-      />
+      <div className="absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <Image
+          src="/images/2-stall-trailer-intro.jpg"
+          alt=""
+          width={1320}
+          height={1539}
+          priority
+          sizes="100vw"
+          className="h-[220%] w-full object-cover object-top"
+        />
+      </div>
       <div
         aria-hidden="true"
         className="absolute inset-0 z-[1] bg-gradient-to-b from-black/40 via-black/20 to-black/50"
