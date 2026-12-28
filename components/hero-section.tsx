@@ -1,22 +1,20 @@
+import Image from 'next/image'
 import { Star } from 'lucide-react'
 
 export function HeroSection() {
   return (
     <section id="top" className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-black">
-      <div
-        role="img"
-        aria-label="Elite Royal Flush black luxury restroom trailer at an evening event"
-        className="absolute inset-0 brightness-110"
-        style={{
-          backgroundImage: "url('/images/2-stall-trailer-intro.jpg')",
-          backgroundPosition: 'center top',
-          backgroundRepeat: 'no-repeat',
-          backgroundSize: 'auto 220%',
-        }}
+      <Image
+        src="/images/2-stall-trailer-intro.jpg"
+        alt="Elite Royal Flush black luxury restroom trailer at an evening event"
+        fill
+        priority
+        sizes="100vw"
+        className="origin-top scale-[2.2] object-cover object-top brightness-110 sm:scale-[1.8] lg:scale-125"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/55"
+        className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/50"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-28 pb-16 sm:px-8 md:px-8 md:pt-32">
