@@ -14,9 +14,9 @@ export function HeroSection() {
           </div>
           <p className="mt-6 text-base">Call or text <a href="tel:+14422580122" className="font-bold text-[#9A7B14] underline underline-offset-4">442-258-0122</a></p>
         </div>
-        <figure>
+        <figure className="mx-auto w-full max-w-md">
           <div className="overflow-hidden rounded-3xl shadow-xl">
-            <Image src="/images/28A79461-FCAD-4FD9-BB1D-D2D30EBA98C1-photo-85023913-CE7C-48B6-BA0B-A04CD37ED104.jpg" alt="Elite Royal Flush clean 3-stall luxury restroom trailer" width={1200} height={900} priority sizes="(max-width: 1024px) 100vw, 50vw" className="aspect-[4/3] w-full object-cover" />
+            <Image src="/images/28A79461-FCAD-4FD9-BB1D-D2D30EBA98C1-photo-85023913-CE7C-48B6-BA0B-A04CD37ED104.jpg" alt="Elite Royal Flush clean 3-stall luxury restroom trailer" width={900} height={1100} priority sizes="(max-width: 1024px) 100vw, 50vw" className="aspect-[4/5] w-full object-cover" />
           </div>
           <figcaption className="mt-3 text-sm font-semibold text-[#44403A]">Our clean 3-stall Elite Royal Flush trailer</figcaption>
         </figure>
