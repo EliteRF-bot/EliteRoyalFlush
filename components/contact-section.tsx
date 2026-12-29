@@ -1,9 +1,9 @@
-import { Instagram, Mail, MapPin, Phone } from 'lucide-react'
+import { AtSign, Mail, MapPin, Phone } from 'lucide-react'
 
 const CONTACT_ITEMS = [
   { icon: Phone, label: 'Phone', value: '442-258-0122', href: 'tel:+14422580122', note: '' },
   { icon: Mail, label: 'Email', value: 'eliteroyalflush7@gmail.com', href: 'mailto:eliteroyalflush7@gmail.com', note: '' },
-  { icon: Instagram, label: 'Instagram', value: '@eliteroyalflush', href: 'https://www.instagram.com/eliteroyalflush/', note: '' },
+  { icon: AtSign, label: 'Instagram', value: '@eliteroyalflush', href: 'https://www.instagram.com/eliteroyalflush/', note: '' },
   { icon: MapPin, label: 'Service Area', value: 'Imperial Valley, Yuma & San Diego', href: '', note: 'Outside these areas? Contact us — we travel!' },
 ]
 
