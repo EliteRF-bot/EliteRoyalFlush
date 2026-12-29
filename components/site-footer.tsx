@@ -1,4 +1,4 @@
-import { Crown, Instagram, Mail, Phone } from 'lucide-react'
+import { AtSign, Crown, Mail, Phone } from 'lucide-react'
 
 const FOOTER_LINKS = [
   { label: 'Trailers & Packages', href: '/#trailers' },
@@ -30,7 +30,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-3">
             <li><a href="tel:+14422580122" className="flex items-center gap-2 font-semibold transition hover:text-[#C9A227]"><Phone className="size-4" aria-hidden="true" />442-258-0122</a></li>
             <li><a href="mailto:eliteroyalflush7@gmail.com" className="flex items-center gap-2 break-all font-semibold transition hover:text-[#C9A227]"><Mail className="size-4 shrink-0" aria-hidden="true" />eliteroyalflush7@gmail.com</a></li>
-            <li><a href="https://www.instagram.com/eliteroyalflush/" target="_blank" rel="noreferrer" className="flex items-center gap-2 font-semibold transition hover:text-[#C9A227]"><Instagram className="size-4" aria-hidden="true" />@eliteroyalflush on Instagram</a></li>
+            <li><a href="https://www.instagram.com/eliteroyalflush/" target="_blank" rel="noreferrer" className="flex items-center gap-2 font-semibold transition hover:text-[#C9A227]"><AtSign className="size-4" aria-hidden="true" />@eliteroyalflush on Instagram</a></li>
           </ul>
         </div>
       </div>
