@@ -1,6 +1,7 @@
 import Image from 'next/image'
 
 const PHOTOS = [
+  { src: '/images/28A79461-FCAD-4FD9-BB1D-D2D30EBA98C1-photo-85023913-CE7C-48B6-BA0B-A04CD37ED104.jpg', alt: 'Elite Royal Flush clean 3-stall luxury restroom trailer', caption: 'Our clean 3-stall trailer' },
   { src: '/images/CDD68F8A-946D-48B9-8F18-EF236EB867A8-photo-A94AEDB5-8E4E-4735-BF62-B1494705DE67.jpg', alt: 'Elite Royal Flush trailer exterior with logo and steps', caption: 'Our trailer, ready for your event' },
   { src: '/images/F6D84E59-0E22-4B5D-8180-82D30C49A9DB-photo-E7AC935B-0112-46EC-BE0B-28924341F08E.jpg', alt: 'Ladies doorway and interior of the Elite Royal Flush trailer', caption: 'Ladies entrance' },
   { src: '/images/80217A1F-0B21-411D-9453-DF7F7CB86F51-photo-0B2AB36D-4354-4C10-8506-98B1F1E6985B.jpg', alt: 'Ladies interior inside the Elite Royal Flush trailer', caption: 'Ladies interior' },
@@ -18,8 +19,8 @@ export function RealGallerySection() {
           <p className="mt-4 text-lg leading-relaxed text-[#44403A]">These are real photos of our Elite Royal Flush trailer — outside, inside, and ready for guests.</p>
         </div>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {PHOTOS.map((photo, index) => (
-            <figure key={photo.src} className={index === 0 ? 'sm:col-span-2 lg:col-span-1' : ''}>
+          {PHOTOS.map((photo) => (
+            <figure key={photo.src}>
               <div className="overflow-hidden rounded-2xl bg-white shadow-sm">
                 <Image src={photo.src} alt={photo.alt} width={900} height={1100} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="aspect-[4/5] w-full object-cover" />
               </div>
